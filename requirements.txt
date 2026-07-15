@@ -1,0 +1,29 @@
+# ==========================================
+# TRADING FLOOR - REQUIREMENTS
+# ==========================================
+
+# --- AI & Agents ---
+openai-agents          # The 'agents' package: Agent, Runner, trace, etc.
+openai                 # AsyncOpenAI client for multi-model support
+
+# --- MCP (Model Context Protocol) ---
+mcp                    # MCPServerStdio, ClientSession, FastMCP
+
+# --- Market Data ---
+massive              # Uncomment if you have a MASSIVE_API_KEY for live market data
+
+# --- Web API (FastAPI backend) ---
+fastapi
+uvicorn
+
+# --- Gradio Dashboard ---
+gradio
+pandas
+plotly
+
+# --- HTTP Requests ---
+requests               # Used by push_server.py
+
+# --- Utilities ---
+pydantic               # BaseModel for accounts and push server
+python-dotenv          # load_dotenv for .env file support
